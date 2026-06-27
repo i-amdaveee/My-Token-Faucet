@@ -1,0 +1,51 @@
+# Compiled files
+out/
+cache/
+*.o
+*.sol.json
+
+# Broadcast logs (contains transaction data)
+broadcast/
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Dependencies (tracked via .gitmodules)
+lib/
+node_modules/
+
+# Environment variables (SENSITIVE!)
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Documentation (generated)
+docs/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Private keys
+*.pem
+*.key
+*.priv
+*.mnemonic
+
+# GitLab specific (keep the folder but ignore certain files)
+.gitlab/**.local
+.gitlab/**/*.tmp
